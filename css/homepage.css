@@ -1,3 +1,19 @@
-        body{
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
             background-color: beige;
         }
+       
+        
+        .google{
+            color: red;
+            padding: 8px 16px 8px 14px;
+            margin: 32px;
+        }
+        .facebook{
+            color: red;
+            padding: 12px 24px 12px 24px ;
+             }
